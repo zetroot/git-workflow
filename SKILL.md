@@ -1,6 +1,6 @@
 ---
 name: git-workflow
-description: Company git workflow — task branches (feature/, bugfix/, ops/ + Jira key), commit messages prefixed with the task number, frequent logical commits, and rebase-only integration with master. Use when creating a branch, staging, committing, syncing with master, resolving conflicts, undoing a change, or preparing a change for review.
+description: Company git workflow — task branches (feature/, bugfix/, ops/ + Jira key), commit messages prefixed with the task number, frequent logical commits, and rebase-only integration with master. Use when creating a branch, staging, committing, syncing with master, resolving conflicts, undoing a change, or preparing a change for review, when working on a task with several changes inside it.
 ---
 
 # Git Workflow
